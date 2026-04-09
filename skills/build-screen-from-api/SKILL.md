@@ -33,11 +33,18 @@ Use when implementing a new data-driven screen (list, detail, dashboard, profile
 - Do not skip empty/error states.
 - Do not leak raw API payload directly to UI without mapping.
 
+## Anti-patterns to reject
+- Fetching in component body with no cancellation strategy.
+- Rendering API fields directly without null guards.
+- No distinction between network error and empty success.
+- One giant screen file containing service, types, and JSX.
+
 ## Expo-specific notes
 - Prefer Expo-compatible data and image libraries.
 - If advanced caching is needed, keep choice managed-workflow compatible.
 
 ## References
 - `skills/build-screen-from-api/references/examples.md`
-- `skills/build-screen-from-api/references/anti-patterns.md`
+- `examples/build-screen-from-api-dashboard-example.md`
+- `examples/build-screen-from-api-list-detail-example.md`
 - `references/mobile-quality-checklist.md`

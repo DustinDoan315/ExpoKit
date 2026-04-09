@@ -33,10 +33,20 @@ Use for new app setup, major route refactors, or when route typing is inconsiste
 - Do not leave route params untyped.
 - Do not mix unrelated flows in a single navigator group.
 
+## Router choice
+### Prefer Expo Router when
+- You want file-based route conventions.
+- Team benefits from route co-location and lower boilerplate.
+
+### Prefer React Navigation when
+- You need highly customized navigator composition.
+- Existing app architecture is already React Navigation-centric.
+
+Both approaches require typed params and clear auth boundaries.
+
 ## Expo-specific notes
 - Use Expo Router when file-based conventions improve team velocity.
 - Use React Navigation directly when imperative/custom navigator behavior is central.
 
 ## References
-- `skills/setup-navigation/references/expo-router-vs-react-navigation.md`
 - `references/managed-vs-prebuild.md`

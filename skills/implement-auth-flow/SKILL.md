@@ -33,11 +33,20 @@ Use when adding sign-in/sign-up/session restore flows or refactoring existing au
 - Do not couple auth API code directly to UI components.
 - Do not skip session restoration edge cases.
 
+## Navigation boundaries
+- Keep auth stack separate from app stack/tabs.
+- Avoid mixing protected and public screens in the same route group without guards.
+- After logout, clear sensitive in-memory caches and reset to unauthenticated entry.
+
+## Token handling
+- Store access/refresh tokens in secure storage when tokens are long-lived.
+- Keep in-memory session state as source of truth for rendered auth state.
+- Handle token refresh failure by forcing clean logout and route reset.
+
 ## Expo-specific notes
 - Prefer Expo-compatible secure storage options.
 - Keep deep link and app resume behavior consistent with navigation stack.
 
 ## References
-- `skills/implement-auth-flow/references/token-handling.md`
-- `skills/implement-auth-flow/references/navigation-flow.md`
+- `examples/implement-auth-flow-example.md`
 - `references/common-ai-mistakes.md`

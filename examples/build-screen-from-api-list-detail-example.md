@@ -1,4 +1,4 @@
-# Example: list + detail flow
+# Example: build-screen-from-api list + detail
 
 ## User task
 "Build a products list screen with pagination and a product detail screen from my REST API."

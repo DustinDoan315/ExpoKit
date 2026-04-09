@@ -1,4 +1,4 @@
-# Example: build a dashboard screen from API
+# Example: build-screen-from-api dashboard
 
 ## User task
 "Create an account dashboard screen from this endpoint response, including retries and empty state."

@@ -33,10 +33,16 @@ Use before internal testing, release candidate, and production submissions.
 - Do not ignore permission overreach.
 - Do not mix staging and production environment values.
 
+## Release checklist
+- Confirm profile-specific build succeeds.
+- Verify app icon/splash on device.
+- Validate login, onboarding, key API flows, and logout.
+- Validate offline/network-loss behavior for critical screens.
+- Confirm crash reporting and basic telemetry are active.
+
 ## Expo-specific notes
 - Ensure EAS profile names and channels match deployment strategy.
 - Align OTA update settings with runtime version policy.
 
 ## References
-- `skills/prepare-eas-release/references/release-checklist.md`
 - `references/mobile-quality-checklist.md`

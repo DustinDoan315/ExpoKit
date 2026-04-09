@@ -1,4 +1,4 @@
-# Example: auth flow implementation
+# Example: implement-auth-flow
 
 ## User task
 "Implement email/password auth with session restore and protected tabs in an Expo app."

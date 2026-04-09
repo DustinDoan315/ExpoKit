@@ -28,9 +28,9 @@ Add content that directly improves AI output for:
 - Keep examples realistic and Expo-safe.
 
 ## Naming conventions
-- Rule files: lowercase kebab-case topics (e.g., `api-state.md`).
-- Skill folders: verb-led kebab-case tasks (e.g., `build-screen-from-api`).
-- Agent files: role-driven kebab-case names (e.g., `perf-reviewer.md`).
+- Rule files: lowercase kebab-case topics (e.g., `rules/api-state.md`).
+- Skill folders: verb-led kebab-case tasks (e.g., `skills/build-screen-from-api/`).
+- Agent files: role-driven kebab-case names (e.g., `agents/perf-reviewer.md`).
 - Reference files: concise topic names, no marketing terms.
 
 ## File structure conventions
@@ -53,7 +53,7 @@ Each skill must define:
 If a skill tries to solve multiple unrelated tasks, split it.
 
 ## How to use references
-- Keep `SKILL.md` concise.
+- Keep each skill file concise.
 - Put deeper tradeoffs, checklists, and anti-patterns in `references/`.
 - Link references from the skill instead of duplicating long sections.
 

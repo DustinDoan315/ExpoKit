@@ -33,10 +33,16 @@ Use when list screens feel slow, jittery, memory-heavy, or when interaction late
 - Do not optimize before identifying likely hot paths.
 - Do not trade away UX clarity for micro-optimizations.
 
+## Quick checklist
+- Stable `keyExtractor` based on persistent IDs.
+- `renderItem` passes minimal, stable props.
+- `onEndReached` guarded against duplicate triggers.
+- Avoid oversized images inside rows.
+- Confirm loading/footer components do not thrash layout.
+
 ## Expo-specific notes
 - Keep optimization stack Expo-compatible.
 - Prefer manageable fixes that remain stable across SDK upgrades.
 
 ## References
-- `skills/optimize-flatlist-screen/references/perf-checklist.md`
 - `references/mobile-quality-checklist.md`

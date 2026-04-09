@@ -5,6 +5,12 @@ A practical AI workflow system for building production-grade Expo React Native a
 ## Why this repo exists
 AI coding assistants are useful, but generic prompts often produce Expo-hostile decisions: incompatible packages, weak navigation typing, poor state handling, and performance regressions. ExpoKit adds constraints and task-based workflows so AI output is safer, more maintainable, and closer to production quality.
 
+## Principles
+- Practical over theoretical.
+- Strong defaults with explicit exceptions.
+- Small, task-specific skills over broad frameworks.
+- Production quality as baseline (typing, UX states, performance, release readiness).
+
 ## Problems it solves
 - Recommending non-Expo-safe packages by default.
 - Suggesting native modules or prebuild too early.
@@ -21,11 +27,12 @@ AI coding assistants are useful, but generic prompts often produce Expo-hostile 
 - Teams that want predictable AI output without vendor lock-in.
 
 ## What is inside this repo
-- **Rules (`rules/`)**: non-negotiable guidance for Expo-safe implementation.
-- **Skills (`skills/`)**: task-driven workflows with required inputs and expected outputs.
-- **Agents (`agents/`)**: role-specific review/generation profiles.
-- **References (`references/`)**: deeper decision docs used by rules and skills.
-- **Examples (`examples/`)**: realistic usage patterns for common app tasks.
+- **Rules (`rules/`)**: [expo](rules/expo.md), [react-native](rules/react-native.md), [typescript](rules/typescript.md), [api-state](rules/api-state.md), [performance](rules/performance.md), [ui-ux](rules/ui-ux.md), [release](rules/release.md)
+- **Skills (`skills/`)**: [build-screen-from-api](skills/build-screen-from-api/SKILL.md), [implement-auth-flow](skills/implement-auth-flow/SKILL.md), [optimize-flatlist-screen](skills/optimize-flatlist-screen/SKILL.md), [prepare-eas-release](skills/prepare-eas-release/SKILL.md), [setup-navigation](skills/setup-navigation/SKILL.md)
+- **Agents (`agents/`)**: [expo-builder](agents/expo-builder.md), [mobile-architect](agents/mobile-architect.md), [perf-reviewer](agents/perf-reviewer.md), [rn-reviewer](agents/rn-reviewer.md)
+- **References (`references/`)**: [package-selection](references/package-selection.md), [managed-vs-prebuild](references/managed-vs-prebuild.md), [mobile-quality-checklist](references/mobile-quality-checklist.md), [common-ai-mistakes](references/common-ai-mistakes.md)
+- **Examples (`examples/`)**: [implement-auth-flow-example](examples/implement-auth-flow-example.md), [build-screen-from-api-list-detail-example](examples/build-screen-from-api-list-detail-example.md), [build-screen-from-api-dashboard-example](examples/build-screen-from-api-dashboard-example.md)
+- **Contributor docs (`docs/`)**: [contribution-guide](docs/contribution-guide.md), [roadmap](docs/roadmap.md), [CLAUDE.md](CLAUDE.md)
 
 ## How to use with AI tools
 1. Start with a task and attach relevant files/context.
@@ -52,16 +59,5 @@ This repo does not code your app for you. It improves AI output by enforcing con
 - Set up navigation structure with typed params.
 - Prepare an Expo app for EAS release.
 
-## MVP features
-- 7 rule files for Expo, RN, TypeScript, performance, API/state, UI/UX, and release.
-- 5 production-oriented skills.
-- 4 focused agents.
-- 4 shared references.
-- 3 realistic examples.
-- Contributor guide and roadmap.
-
-## Roadmap
-See [`docs/roadmap.md`](docs/roadmap.md) for planned skills and expansion areas.
-
 ## Contributing
-Read [`CLAUDE.md`](CLAUDE.md) and [`docs/contribution-guide.md`](docs/contribution-guide.md) before opening a PR. Prioritize narrow, task-driven additions that materially improve Expo AI outputs.
+Read [`CLAUDE.md`](CLAUDE.md) and [`docs/contribution-guide.md`](docs/contribution-guide.md) before opening a PR. Prioritize narrow, task-driven additions that materially improve Expo AI outputs. Planned expansion work lives in [`docs/roadmap.md`](docs/roadmap.md).
